@@ -1,0 +1,35 @@
+# ROS 2 workspace files
+build/
+install/
+log/
+*.pyc
+__pycache__/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+
+# Python
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
